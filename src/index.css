@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small demo-only styles: center the app and set a neutral background */
+html, body, #root {
+  height: 100%;
+}
+
+/* Default to dark mode look for the demo. We use Tailwind utilities via @apply:
+   - bg-gray-900: very dark background
+   - text-gray-100: near-white text for good contrast
+ */
+body {
+  @apply bg-gray-900 text-gray-100;
+}
+
